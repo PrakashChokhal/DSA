@@ -129,6 +129,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0035-search-insert-position](https://github.com/PrakashChokhal/DSA/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/PrakashChokhal/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/PrakashChokhal/DSA/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Prefix Sum
@@ -182,4 +183,8 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PrakashChokhal/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
