@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "tagId": "9"
+  },
+  "updatedAt": "2026-12-04T14:36:13.006Z",
+  "problems": [
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3884-first-matching-character-from-both-ends/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3884-first-matching-character-from-both-ends.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
+          "sha": "1f7ea6ce22a0547239b7e3d84a5ca490cda19a07",
+          "lastSyncedAt": "2026-12-04T14:36:13.006Z"
+        }
+      ]
+    }
+  ]
+}
