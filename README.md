@@ -61,6 +61,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [2409-count-days-spent-together](https://github.com/PrakashChokhal/DSA/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/PrakashChokhal/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashChokhal/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashChokhal/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -123,6 +124,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0059-spiral-matrix-ii](https://github.com/PrakashChokhal/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/PrakashChokhal/DSA/tree/master/0067-add-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashChokhal/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashChokhal/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
 | ------- |
@@ -142,6 +144,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/PrakashChokhal/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashChokhal/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
