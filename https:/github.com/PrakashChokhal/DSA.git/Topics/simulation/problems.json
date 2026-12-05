@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-10-10T15:35:19.027Z",
+  "updatedAt": "2026-12-05T14:14:12.691Z",
   "problems": [
     {
       "frontendId": "54",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
           "sha": "ea0bf5e85e3c66bad4effd4dff58c3a813fb5f23",
           "lastSyncedAt": "2026-09-20T10:54:32.624Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3561-resulting-string-after-adjacent-removals.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp",
+          "sha": "3ab784deccc8df06b76e6e28a439ca4be0a2963e",
+          "lastSyncedAt": "2026-12-05T14:14:12.691Z"
         }
       ]
     }
