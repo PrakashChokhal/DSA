@@ -15,6 +15,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrakashChokhal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0835-image-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0835-image-overlap) |
+| [0860-lemonade-change](https://github.com/PrakashChokhal/DSA/tree/master/0860-lemonade-change) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -81,6 +82,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/PrakashChokhal/DSA/tree/master/0860-lemonade-change) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakashChokhal/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
