@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T14:36:13.006Z",
+  "updatedAt": "2026-12-07T14:02:36.238Z",
   "problems": [
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0455-assign-cookies.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/0455-assign-cookies.cpp",
+          "sha": "1118f47fa577fd866cbda897754de3dba14be4cb",
+          "lastSyncedAt": "2026-12-07T14:02:36.238Z"
+        }
+      ]
+    },
     {
       "frontendId": "3884",
       "title": "First Matching Character From Both Ends",
