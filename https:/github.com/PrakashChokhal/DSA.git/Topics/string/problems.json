@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:14:12.691Z",
+  "updatedAt": "2026-12-07T14:36:10.530Z",
   "problems": [
     {
       "frontendId": "22",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0067-add-binary/0067-add-binary.cpp",
           "sha": "a77437e3111763b8ae45148d5f84e5e5a3f9090c",
           "lastSyncedAt": "2026-10-02T03:00:12.091Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0409-longest-palindrome.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/0409-longest-palindrome.cpp",
+          "sha": "a20d74118ff6e70531a00e938961917c4962697d",
+          "lastSyncedAt": "2026-12-07T14:36:10.530Z"
         }
       ]
     },
