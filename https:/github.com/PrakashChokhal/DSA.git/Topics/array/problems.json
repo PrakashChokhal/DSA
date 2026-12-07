@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-05T15:32:51.797Z",
+  "updatedAt": "2026-12-07T14:02:36.238Z",
   "problems": [
     {
       "frontendId": "35",
@@ -104,6 +104,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp",
           "sha": "4d5d18f383c06d5e59085872c66e00499ab0db6c",
           "lastSyncedAt": "2026-11-01T15:17:20.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0455-assign-cookies.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/0455-assign-cookies.cpp",
+          "sha": "1118f47fa577fd866cbda897754de3dba14be4cb",
+          "lastSyncedAt": "2026-12-07T14:02:36.238Z"
         }
       ]
     },
