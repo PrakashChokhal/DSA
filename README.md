@@ -13,6 +13,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0136-single-number](https://github.com/PrakashChokhal/DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrakashChokhal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0835-image-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0835-image-overlap) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -79,6 +80,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakashChokhal/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -180,14 +182,20 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/PrakashChokhal/DSA/tree/master/0278-first-bad-version) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
