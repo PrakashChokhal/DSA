@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T14:02:36.238Z",
+  "updatedAt": "2026-12-07T14:20:40.601Z",
   "problems": [
     {
       "frontendId": "35",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0835-image-overlap/0835-image-overlap.cpp",
           "sha": "80dfe2003de5275a7b516112dbab273c9e520f0a",
           "lastSyncedAt": "2026-09-13T16:28:18.252Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "problemName": "0860-lemonade-change",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0860-lemonade-change/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0860-lemonade-change/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0860-lemonade-change.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0860-lemonade-change/0860-lemonade-change.cpp",
+          "sha": "a44812bf4838a87a3199d707a333b3b96afee81b",
+          "lastSyncedAt": "2026-12-07T14:20:40.601Z"
         }
       ]
     },
