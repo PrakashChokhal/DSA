@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-10-15T15:30:15.021Z",
+  "updatedAt": "2026-12-07T14:36:10.530Z",
   "problems": [
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0409-longest-palindrome.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/0409-longest-palindrome.cpp",
+          "sha": "a20d74118ff6e70531a00e938961917c4962697d",
+          "lastSyncedAt": "2026-12-07T14:36:10.530Z"
+        }
+      ]
+    },
     {
       "frontendId": "1658",
       "title": "Minimum Operations to Reduce X to Zero",
