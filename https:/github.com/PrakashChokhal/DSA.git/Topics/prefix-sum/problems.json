@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "prefix-sum",
-    "name": "Prefix Sum"
+    "name": "Prefix Sum",
+    "tagId": "61068"
   },
-  "updatedAt": "2026-09-23T18:19:39.625Z",
+  "updatedAt": "2026-12-08T14:29:28.436Z",
   "problems": [
     {
       "frontendId": "1658",
@@ -23,6 +24,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.cpp",
           "sha": "514d9716595420ca91f69c56bfb42e3d35c42934",
           "lastSyncedAt": "2026-09-23T18:19:39.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2256-minimum-average-difference.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/2256-minimum-average-difference.cpp",
+          "sha": "2af527388c1ad95288ff8fee251135dc606ddcac",
+          "lastSyncedAt": "2026-12-08T14:29:28.436Z"
         }
       ]
     }
