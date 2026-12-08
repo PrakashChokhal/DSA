@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 15 | 12 | 0 |
+| 29 | 16 | 13 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 25 |
+| 2 days | 4 days | 26 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-02 | 2 |
 | 2026-10-10 | 1 |
 | 2026-10-15 | 1 |
 | 2026-10-16 | 1 |
@@ -28,20 +27,21 @@ Contains topicwise list of solved problems.
 | 2026-11-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
-| 2026-12-07 | 2 |
+| 2026-12-07 | 3 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 15 | 56% |
-| Math | 8 | 30% |
-| String | 6 | 22% |
-| Bit Manipulation | 5 | 19% |
-| Greedy | 4 | 15% |
-| Simulation | 4 | 15% |
-| Binary Search | 3 | 11% |
-| Hash Table | 3 | 11% |
+| Array | 16 | 55% |
+| Math | 8 | 28% |
+| String | 7 | 24% |
+| Greedy | 6 | 21% |
+| Bit Manipulation | 5 | 17% |
+| Hash Table | 5 | 17% |
+| Simulation | 4 | 14% |
+| Binary Search | 3 | 10% |
 | Divide and Conquer | 2 | 7% |
 | Matrix | 2 | 7% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
+| [Array](Topics/array/) | 18 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 3 |
@@ -59,8 +59,8 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
-| [Greedy](Topics/greedy/) | 4 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Greedy](Topics/greedy/) | 6 |
+| [Hash Table](Topics/hash-table/) | 5 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 8 |
 | [Matrix](Topics/matrix/) | 2 |
@@ -69,8 +69,8 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 7 |
+| [String](Topics/string/) | 8 |
 | [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
