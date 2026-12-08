@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T11:26:35.447Z",
+  "updatedAt": "2026-12-08T14:29:28.436Z",
   "problems": [
     {
       "frontendId": "35",
@@ -244,6 +244,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.cpp",
           "sha": "d8d9de6ca94e9c3b0154493c2537e4e0ce6fbc6c",
           "lastSyncedAt": "2026-08-30T16:41:19.150Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2256-minimum-average-difference.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/2256-minimum-average-difference.cpp",
+          "sha": "2af527388c1ad95288ff8fee251135dc606ddcac",
+          "lastSyncedAt": "2026-12-08T14:29:28.436Z"
         }
       ]
     },
