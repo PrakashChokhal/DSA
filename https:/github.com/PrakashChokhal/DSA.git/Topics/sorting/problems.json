@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-07T14:02:36.238Z",
+  "updatedAt": "2026-12-08T11:26:35.447Z",
   "problems": [
     {
       "frontendId": "455",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/0455-assign-cookies.cpp",
           "sha": "1118f47fa577fd866cbda897754de3dba14be4cb",
           "lastSyncedAt": "2026-12-07T14:02:36.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2007",
+      "title": "Find Original Array From Doubled Array",
+      "slug": "find-original-array-from-doubled-array",
+      "problemName": "2007-find-original-array-from-doubled-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-original-array-from-doubled-array/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/2007-find-original-array-from-doubled-array/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/2007-find-original-array-from-doubled-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2007-find-original-array-from-doubled-array.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/2007-find-original-array-from-doubled-array/2007-find-original-array-from-doubled-array.cpp",
+          "sha": "7eee9199332b2bc63368d8250ccef9b037848139",
+          "lastSyncedAt": "2026-12-08T11:26:35.447Z"
         }
       ]
     }
