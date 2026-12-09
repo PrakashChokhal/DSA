@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-09T12:37:57.289Z",
+  "updatedAt": "2026-12-09T13:44:09.657Z",
   "problems": [
     {
       "frontendId": "409",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/0561-array-partition.cpp",
           "sha": "5badf58fae82c1098ec22c09e90ef667e4674582",
           "lastSyncedAt": "2026-12-09T12:37:57.289Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0605-can-place-flowers/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0605-can-place-flowers.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0605-can-place-flowers/0605-can-place-flowers.cpp",
+          "sha": "181a39f91a84a6fe116731c036e2d999e21bd5c9",
+          "lastSyncedAt": "2026-12-09T13:44:09.657Z"
         }
       ]
     },
