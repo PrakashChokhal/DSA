@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "counting-sort",
+    "name": "Counting Sort",
+    "tagId": "61072"
+  },
+  "updatedAt": "2026-12-09T12:37:57.289Z",
+  "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0561-array-partition.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/0561-array-partition.cpp",
+          "sha": "5badf58fae82c1098ec22c09e90ef667e4674582",
+          "lastSyncedAt": "2026-12-09T12:37:57.289Z"
+        }
+      ]
+    }
+  ]
+}
