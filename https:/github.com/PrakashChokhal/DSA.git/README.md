@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 17 | 14 | 0 |
+| 32 | 18 | 14 | 0 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-05 | 1 |
 | 2026-12-07 | 3 |
 | 2026-12-08 | 2 |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 18 | 58% |
-| Math | 8 | 26% |
-| Greedy | 7 | 23% |
-| String | 7 | 23% |
+| Array | 19 | 59% |
+| Greedy | 8 | 25% |
+| Math | 8 | 25% |
+| String | 7 | 22% |
 | Bit Manipulation | 5 | 16% |
 | Hash Table | 5 | 16% |
 | Simulation | 4 | 13% |
-| Binary Search | 3 | 10% |
-| Sorting | 3 | 10% |
+| Binary Search | 3 | 9% |
+| Sorting | 3 | 9% |
 | Divide and Conquer | 2 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 20 |
+| [Array](Topics/array/) | 21 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 3 |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
-| [Greedy](Topics/greedy/) | 7 |
+| [Greedy](Topics/greedy/) | 8 |
 | [Hash Table](Topics/hash-table/) | 5 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 8 |
