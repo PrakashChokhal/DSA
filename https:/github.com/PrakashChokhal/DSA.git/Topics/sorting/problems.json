@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-08T11:26:35.447Z",
+  "updatedAt": "2026-12-09T12:37:57.289Z",
   "problems": [
     {
       "frontendId": "455",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0455-assign-cookies/0455-assign-cookies.cpp",
           "sha": "1118f47fa577fd866cbda897754de3dba14be4cb",
           "lastSyncedAt": "2026-12-07T14:02:36.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0561-array-partition.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/0561-array-partition.cpp",
+          "sha": "5badf58fae82c1098ec22c09e90ef667e4674582",
+          "lastSyncedAt": "2026-12-09T12:37:57.289Z"
         }
       ]
     },
