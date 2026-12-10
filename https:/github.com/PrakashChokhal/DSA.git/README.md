@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 18 | 14 | 0 |
+| 33 | 18 | 15 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 4 days | 27 |
+| 4 days | 4 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-15 | 1 |
 | 2026-10-16 | 1 |
 | 2026-10-20 | 1 |
 | 2026-10-22 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 3 |
 | 2026-12-08 | 2 |
 | 2026-12-09 | 2 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 19 | 59% |
-| Greedy | 8 | 25% |
-| Math | 8 | 25% |
-| String | 7 | 22% |
-| Bit Manipulation | 5 | 16% |
-| Hash Table | 5 | 16% |
-| Simulation | 4 | 13% |
+| Array | 20 | 61% |
+| Greedy | 8 | 24% |
+| Math | 8 | 24% |
+| String | 7 | 21% |
+| Hash Table | 6 | 18% |
+| Bit Manipulation | 5 | 15% |
+| Simulation | 5 | 15% |
 | Binary Search | 3 | 9% |
 | Sorting | 3 | 9% |
 | Divide and Conquer | 2 | 6% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
+| [Array](Topics/array/) | 22 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 3 |
@@ -61,14 +61,14 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 8 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 8 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 3 |
 | [Stack](Topics/stack/) | 1 |
