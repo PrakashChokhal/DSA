@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-08T11:26:35.447Z",
+  "updatedAt": "2026-12-10T14:31:17.677Z",
   "problems": [
     {
       "frontendId": "409",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2007-find-original-array-from-doubled-array/2007-find-original-array-from-doubled-array.cpp",
           "sha": "7eee9199332b2bc63368d8250ccef9b037848139",
           "lastSyncedAt": "2026-12-08T11:26:35.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/2295-replace-elements-in-an-array/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2295-replace-elements-in-an-array.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
+          "sha": "ccbb3aa7717388cfdfdbaceea40e43cb81025782",
+          "lastSyncedAt": "2026-12-10T14:31:17.677Z"
         }
       ]
     },
