@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T14:31:17.677Z",
+  "updatedAt": "2026-12-10T14:58:12.894Z",
   "problems": [
     {
       "frontendId": "35",
@@ -344,6 +344,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "b6711e7674434fec383e81be10e1deade014a388",
           "lastSyncedAt": "2026-10-15T15:30:15.021Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3483",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "problemName": "3483-unique-3-digit-even-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-3-digit-even-numbers/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3483-unique-3-digit-even-numbers/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3483-unique-3-digit-even-numbers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3483-unique-3-digit-even-numbers.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.cpp",
+          "sha": "2e651ad24f93be79eb8b639a8f7479a283b3f205",
+          "lastSyncedAt": "2026-12-10T14:58:12.894Z"
         }
       ]
     },
