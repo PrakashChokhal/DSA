@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T13:44:09.657Z",
+  "updatedAt": "2026-12-10T14:31:17.677Z",
   "problems": [
     {
       "frontendId": "35",
@@ -304,6 +304,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/2256-minimum-average-difference.cpp",
           "sha": "2af527388c1ad95288ff8fee251135dc606ddcac",
           "lastSyncedAt": "2026-12-08T14:29:28.436Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/2295-replace-elements-in-an-array/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2295-replace-elements-in-an-array.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
+          "sha": "ccbb3aa7717388cfdfdbaceea40e43cb81025782",
+          "lastSyncedAt": "2026-12-10T14:31:17.677Z"
         }
       ]
     },
