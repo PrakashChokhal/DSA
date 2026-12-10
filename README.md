@@ -23,6 +23,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/PrakashChokhal/DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/PrakashChokhal/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakashChokhal/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrakashChokhal/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -83,6 +84,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
+| [2295-replace-elements-in-an-array](https://github.com/PrakashChokhal/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakashChokhal/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Greedy
@@ -138,6 +140,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0054-spiral-matrix](https://github.com/PrakashChokhal/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrakashChokhal/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/PrakashChokhal/DSA/tree/master/0067-add-binary) |
+| [2295-replace-elements-in-an-array](https://github.com/PrakashChokhal/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashChokhal/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashChokhal/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
