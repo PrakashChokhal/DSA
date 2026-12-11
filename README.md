@@ -73,6 +73,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashChokhal/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -212,6 +213,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Interactive
 |  |
 | ------- |
