@@ -28,6 +28,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [3483-unique-3-digit-even-numbers](https://github.com/PrakashChokhal/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrakashChokhal/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrakashChokhal/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PrakashChokhal/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -102,6 +103,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakashChokhal/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -126,6 +128,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [2409-count-days-spent-together](https://github.com/PrakashChokhal/DSA/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrakashChokhal/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakashChokhal/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrakashChokhal/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PrakashChokhal/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 ## Matrix
@@ -207,6 +210,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
