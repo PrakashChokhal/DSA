@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T14:37:36.017Z",
+  "updatedAt": "2026-12-12T14:55:18.286Z",
   "problems": [
     {
       "frontendId": "455",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0561-array-partition/0561-array-partition.cpp",
           "sha": "5badf58fae82c1098ec22c09e90ef667e4674582",
           "lastSyncedAt": "2026-12-09T12:37:57.289Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "problemName": "0976-largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-perimeter-triangle/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0976-largest-perimeter-triangle/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0976-largest-perimeter-triangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0976-largest-perimeter-triangle.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
+          "sha": "8d6ee38e8dadf8a9aeea8550fa04eaa158a7e58a",
+          "lastSyncedAt": "2026-12-12T14:55:18.286Z"
         }
       ]
     },
