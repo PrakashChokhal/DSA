@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-09T12:37:57.289Z",
+  "updatedAt": "2026-12-12T14:37:36.017Z",
   "problems": [
     {
       "frontendId": "455",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2007-find-original-array-from-doubled-array/2007-find-original-array-from-doubled-array.cpp",
           "sha": "7eee9199332b2bc63368d8250ccef9b037848139",
           "lastSyncedAt": "2026-12-08T11:26:35.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.cpp",
+          "sha": "a27599bbe6139c37c4e2956919865513a445c2d3",
+          "lastSyncedAt": "2026-12-12T14:37:36.017Z"
         }
       ]
     }
