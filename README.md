@@ -18,6 +18,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0605-can-place-flowers](https://github.com/PrakashChokhal/DSA/tree/master/0605-can-place-flowers) |
 | [0835-image-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/PrakashChokhal/DSA/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
@@ -99,6 +100,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/PrakashChokhal/DSA/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/PrakashChokhal/DSA/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PrakashChokhal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -125,6 +127,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrakashChokhal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0836-rectangle-overlap) |
+| [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [2409-count-days-spent-together](https://github.com/PrakashChokhal/DSA/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrakashChokhal/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakashChokhal/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -208,6 +211,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
+| [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -226,6 +230,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 ## Counting Sort
 |  |
 | ------- |
@@ -234,4 +239,8 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrakashChokhal/DSA/tree/master/3483-unique-3-digit-even-numbers) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
