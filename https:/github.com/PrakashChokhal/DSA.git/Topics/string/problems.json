@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T14:36:10.530Z",
+  "updatedAt": "2026-12-13T12:29:59.436Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "a20d74118ff6e70531a00e938961917c4962697d",
           "lastSyncedAt": "2026-12-07T14:36:10.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/1844-replace-all-digits-with-characters/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1844-replace-all-digits-with-characters.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.cpp",
+          "sha": "c0d90a1fb80c0bd5f5316f112df6b639cf58ed10",
+          "lastSyncedAt": "2026-12-13T12:29:59.436Z"
         }
       ]
     },
