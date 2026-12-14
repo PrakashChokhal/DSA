@@ -18,6 +18,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0605-can-place-flowers](https://github.com/PrakashChokhal/DSA/tree/master/0605-can-place-flowers) |
 | [0835-image-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/PrakashChokhal/DSA/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -67,6 +68,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/PrakashChokhal/DSA/tree/master/0067-add-binary) |
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
+| [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/PrakashChokhal/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/PrakashChokhal/DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -101,6 +103,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/PrakashChokhal/DSA/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/PrakashChokhal/DSA/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -220,6 +223,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
+| [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3983-subsequence-after-one-replacement) |
