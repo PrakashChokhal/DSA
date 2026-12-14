@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T14:55:18.286Z",
+  "updatedAt": "2026-12-14T14:03:05.560Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0089-gray-code/0089-gray-code.cpp",
           "sha": "0a37228a3c6185031d03ab763592632489c57f29",
           "lastSyncedAt": "2026-10-16T16:37:48.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "292",
+      "title": "Nim Game",
+      "slug": "nim-game",
+      "problemName": "0292-nim-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/nim-game/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0292-nim-game/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0292-nim-game/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0292-nim-game.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0292-nim-game/0292-nim-game.cpp",
+          "sha": "c9f338963f49ee15b99d46c8e802eedee59609d8",
+          "lastSyncedAt": "2026-12-14T14:03:05.560Z"
         }
       ]
     },
