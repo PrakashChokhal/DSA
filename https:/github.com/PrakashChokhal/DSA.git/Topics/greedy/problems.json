@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-14T13:35:13.135Z",
+  "updatedAt": "2026-12-14T13:54:39.990Z",
   "problems": [
     {
       "frontendId": "409",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
           "sha": "8d6ee38e8dadf8a9aeea8550fa04eaa158a7e58a",
           "lastSyncedAt": "2026-12-12T14:55:18.286Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1005",
+      "title": "Maximize Sum Of Array After K Negations",
+      "slug": "maximize-sum-of-array-after-k-negations",
+      "problemName": "1005-maximize-sum-of-array-after-k-negations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/1005-maximize-sum-of-array-after-k-negations/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/1005-maximize-sum-of-array-after-k-negations/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1005-maximize-sum-of-array-after-k-negations.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/1005-maximize-sum-of-array-after-k-negations/1005-maximize-sum-of-array-after-k-negations.cpp",
+          "sha": "02ba601009f0fe8ea5d26f361e8e6c879e5e1506",
+          "lastSyncedAt": "2026-12-14T13:54:39.990Z"
         }
       ]
     },
