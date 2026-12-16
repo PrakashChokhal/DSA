@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T13:54:39.990Z",
+  "updatedAt": "2026-12-16T15:11:23.284Z",
   "problems": [
     {
       "frontendId": "35",
@@ -504,6 +504,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp",
           "sha": "a83bdec5d9c0c518f3d08f4793f36cab67dbc28a",
           "lastSyncedAt": "2026-11-03T15:45:10.474Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3738",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "problemName": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp",
+          "sha": "81a5da4cf82576020437a286d9e5b0ee4c7eeb6b",
+          "lastSyncedAt": "2026-12-16T15:11:23.284Z"
         }
       ]
     },
