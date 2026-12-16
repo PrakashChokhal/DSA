@@ -33,6 +33,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PrakashChokhal/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PrakashChokhal/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PrakashChokhal/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Bit Manipulation
@@ -201,6 +202,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0022-generate-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0338-counting-bits](https://github.com/PrakashChokhal/DSA/tree/master/0338-counting-bits) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PrakashChokhal/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
 |  |
 | ------- |
