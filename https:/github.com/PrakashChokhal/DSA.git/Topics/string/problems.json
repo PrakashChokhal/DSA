@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T13:35:13.135Z",
+  "updatedAt": "2026-12-17T15:49:58.674Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0022-generate-parentheses/0022-generate-parentheses.cpp",
           "sha": "c8710f2fd035d401a2daa93a1660c724f4e42970",
           "lastSyncedAt": "2026-10-02T02:39:09.198Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0058-length-of-last-word/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0058-length-of-last-word.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0058-length-of-last-word/0058-length-of-last-word.cpp",
+          "sha": "adccf7d14d683070e0ff23996b5b01ca53bf511f",
+          "lastSyncedAt": "2026-12-17T15:49:58.674Z"
         }
       ]
     },
