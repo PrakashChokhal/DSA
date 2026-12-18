@@ -70,6 +70,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/PrakashChokhal/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/PrakashChokhal/DSA/tree/master/0067-add-binary) |
+| [0125-valid-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0125-valid-palindrome) |
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
@@ -231,6 +232,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
