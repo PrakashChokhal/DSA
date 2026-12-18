@@ -73,6 +73,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0125-valid-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/PrakashChokhal/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/PrakashChokhal/DSA/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/PrakashChokhal/DSA/tree/master/0205-isomorphic-strings) |
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
@@ -94,6 +95,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/PrakashChokhal/DSA/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
