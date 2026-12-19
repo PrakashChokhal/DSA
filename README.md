@@ -23,6 +23,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/PrakashChokhal/DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PrakashChokhal/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2007-find-original-array-from-doubled-array](https://github.com/PrakashChokhal/DSA/tree/master/2007-find-original-array-from-doubled-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PrakashChokhal/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/PrakashChokhal/DSA/tree/master/2256-minimum-average-difference) |
@@ -81,6 +82,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/PrakashChokhal/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/PrakashChokhal/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PrakashChokhal/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/PrakashChokhal/DSA/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/PrakashChokhal/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashChokhal/DSA/tree/master/3498-reverse-degree-of-a-string) |
@@ -246,6 +248,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PrakashChokhal/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PrakashChokhal/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PrakashChokhal/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Interactive
