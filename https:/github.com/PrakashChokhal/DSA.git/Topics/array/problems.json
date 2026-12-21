@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T15:11:23.284Z",
+  "updatedAt": "2026-12-21T15:17:09.895Z",
   "problems": [
     {
       "frontendId": "35",
@@ -404,6 +404,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.cpp",
           "sha": "b6711e7674434fec383e81be10e1deade014a388",
           "lastSyncedAt": "2026-10-15T15:30:15.021Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3042",
+      "title": "Count Prefix and Suffix Pairs I",
+      "slug": "count-prefix-and-suffix-pairs-i",
+      "problemName": "3042-count-prefix-and-suffix-pairs-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3042-count-prefix-and-suffix-pairs-i.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/3042-count-prefix-and-suffix-pairs-i.cpp",
+          "sha": "735c26d70ac83305802790cd992d549846b1eb3a",
+          "lastSyncedAt": "2026-12-21T15:17:09.895Z"
         }
       ]
     },
