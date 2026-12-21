@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "trie",
+    "name": "Trie",
+    "tagId": "27"
+  },
+  "updatedAt": "2026-12-21T15:17:09.895Z",
+  "problems": [
+    {
+      "frontendId": "3042",
+      "title": "Count Prefix and Suffix Pairs I",
+      "slug": "count-prefix-and-suffix-pairs-i",
+      "problemName": "3042-count-prefix-and-suffix-pairs-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-i/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3042-count-prefix-and-suffix-pairs-i.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/3042-count-prefix-and-suffix-pairs-i.cpp",
+          "sha": "735c26d70ac83305802790cd992d549846b1eb3a",
+          "lastSyncedAt": "2026-12-21T15:17:09.895Z"
+        }
+      ]
+    }
+  ]
+}
