@@ -69,6 +69,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0022-generate-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/PrakashChokhal/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/PrakashChokhal/DSA/tree/master/0067-add-binary) |
@@ -245,6 +246,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 ## Two Pointers
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
@@ -305,9 +307,22 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/PrakashChokhal/DSA/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Hash Function
 |  |
 | ------- |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/PrakashChokhal/DSA/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
