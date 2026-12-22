@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "knuth-morris-pratt-algorithm",
+    "name": "Knuth–Morris–Pratt Algorithm",
+    "tagId": "122018"
+  },
+  "updatedAt": "2026-12-22T10:36:29.998Z",
+  "problems": [
+    {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "sha": "41b119d510b9f1e199e24feab34e8b9499dab22a",
+          "lastSyncedAt": "2026-12-22T10:36:29.998Z"
+        }
+      ]
+    }
+  ]
+}
