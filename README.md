@@ -80,6 +80,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0171-excel-sheet-column-number](https://github.com/PrakashChokhal/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/PrakashChokhal/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PrakashChokhal/DSA/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/PrakashChokhal/DSA/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
@@ -225,6 +226,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0022-generate-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0338-counting-bits](https://github.com/PrakashChokhal/DSA/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/PrakashChokhal/DSA/tree/master/0392-is-subsequence) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PrakashChokhal/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
 |  |
@@ -258,6 +260,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0005-longest-palindromic-substring](https://github.com/PrakashChokhal/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrakashChokhal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0125-valid-palindrome) |
+| [0392-is-subsequence](https://github.com/PrakashChokhal/DSA/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/PrakashChokhal/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/PrakashChokhal/DSA/tree/master/0942-di-string-match) |
