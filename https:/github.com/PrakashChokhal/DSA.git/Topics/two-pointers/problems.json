@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-22T10:47:09.341Z",
+  "updatedAt": "2026-12-23T14:15:13.372Z",
   "problems": [
     {
       "frontendId": "5",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "sha": "41b119d510b9f1e199e24feab34e8b9499dab22a",
           "lastSyncedAt": "2026-12-22T10:36:29.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0392-is-subsequence/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0392-is-subsequence.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0392-is-subsequence/0392-is-subsequence.cpp",
+          "sha": "baad17e2b0dd19305a0a9894b100bcdb1500ba24",
+          "lastSyncedAt": "2026-12-23T14:15:13.372Z"
         }
       ]
     },
