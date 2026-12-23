@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T11:03:57.802Z",
+  "updatedAt": "2026-12-23T13:43:06.228Z",
   "problems": [
     {
       "frontendId": "5",
@@ -144,6 +144,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0680-valid-palindrome-ii/0680-valid-palindrome-ii.cpp",
           "sha": "52325fcfd89ae37f8c67d594fd98f981c6e54910",
           "lastSyncedAt": "2026-12-14T13:35:13.135Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "problemName": "1662-check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/1662-check-if-two-string-arrays-are-equivalent/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/1662-check-if-two-string-arrays-are-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1662-check-if-two-string-arrays-are-equivalent.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.cpp",
+          "sha": "0f385e760b4439ba94f1ba2bae93678da7e428c8",
+          "lastSyncedAt": "2026-12-23T13:43:06.228Z"
         }
       ]
     },
