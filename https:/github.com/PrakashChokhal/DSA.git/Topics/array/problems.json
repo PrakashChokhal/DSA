@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-21T15:17:09.895Z",
+  "updatedAt": "2026-12-23T13:43:06.228Z",
   "problems": [
     {
       "frontendId": "35",
@@ -304,6 +304,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.cpp",
           "sha": "514d9716595420ca91f69c56bfb42e3d35c42934",
           "lastSyncedAt": "2026-09-23T18:19:39.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1662",
+      "title": "Check If Two String Arrays are Equivalent",
+      "slug": "check-if-two-string-arrays-are-equivalent",
+      "problemName": "1662-check-if-two-string-arrays-are-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/1662-check-if-two-string-arrays-are-equivalent/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/1662-check-if-two-string-arrays-are-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1662-check-if-two-string-arrays-are-equivalent.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/1662-check-if-two-string-arrays-are-equivalent/1662-check-if-two-string-arrays-are-equivalent.cpp",
+          "sha": "0f385e760b4439ba94f1ba2bae93678da7e428c8",
+          "lastSyncedAt": "2026-12-23T13:43:06.228Z"
         }
       ]
     },
