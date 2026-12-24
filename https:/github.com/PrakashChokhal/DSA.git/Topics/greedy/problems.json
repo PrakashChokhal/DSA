@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-22T11:03:57.802Z",
+  "updatedAt": "2026-12-24T13:53:39.013Z",
   "problems": [
     {
       "frontendId": "409",
@@ -24,6 +24,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0409-longest-palindrome/0409-longest-palindrome.cpp",
           "sha": "a20d74118ff6e70531a00e938961917c4962697d",
           "lastSyncedAt": "2026-12-07T14:36:10.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "435",
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "problemName": "0435-non-overlapping-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0435-non-overlapping-intervals/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0435-non-overlapping-intervals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0435-non-overlapping-intervals.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp",
+          "sha": "8a732decb2106cf20f2966ad727779bdc992b4f3",
+          "lastSyncedAt": "2026-12-24T13:53:39.013Z"
         }
       ]
     },
