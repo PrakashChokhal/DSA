@@ -12,6 +12,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/PrakashChokhal/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/PrakashChokhal/DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/PrakashChokhal/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrakashChokhal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
@@ -121,6 +122,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/PrakashChokhal/DSA/tree/master/0409-longest-palindrome) |
+| [0435-non-overlapping-intervals](https://github.com/PrakashChokhal/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/PrakashChokhal/DSA/tree/master/0605-can-place-flowers) |
@@ -228,6 +230,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0338-counting-bits](https://github.com/PrakashChokhal/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/PrakashChokhal/DSA/tree/master/0392-is-subsequence) |
+| [0435-non-overlapping-intervals](https://github.com/PrakashChokhal/DSA/tree/master/0435-non-overlapping-intervals) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PrakashChokhal/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
 |  |
@@ -247,6 +250,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | ------- |
 | [0242-valid-anagram](https://github.com/PrakashChokhal/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/PrakashChokhal/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/PrakashChokhal/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/PrakashChokhal/DSA/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
