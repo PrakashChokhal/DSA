@@ -158,6 +158,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0171-excel-sheet-column-number](https://github.com/PrakashChokhal/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/PrakashChokhal/DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/PrakashChokhal/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrakashChokhal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
@@ -293,6 +294,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PrakashChokhal/DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/PrakashChokhal/DSA/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
