@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T14:03:05.560Z",
+  "updatedAt": "2026-12-24T03:12:02.245Z",
   "problems": [
     {
       "frontendId": "67",
@@ -64,6 +64,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0292-nim-game/0292-nim-game.cpp",
           "sha": "c9f338963f49ee15b99d46c8e802eedee59609d8",
           "lastSyncedAt": "2026-12-14T14:03:05.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "problemName": "0319-bulb-switcher",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0319-bulb-switcher/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0319-bulb-switcher/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0319-bulb-switcher.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0319-bulb-switcher/0319-bulb-switcher.cpp",
+          "sha": "d697d63786dd053e594d23f23089d28915a03f80",
+          "lastSyncedAt": "2026-12-24T03:12:02.245Z"
         }
       ]
     },
