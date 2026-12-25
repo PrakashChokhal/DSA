@@ -50,6 +50,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0191-number-of-1-bits](https://github.com/PrakashChokhal/DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/PrakashChokhal/DSA/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/PrakashChokhal/DSA/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Tree
 |  |
@@ -59,10 +60,12 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/PrakashChokhal/DSA/tree/master/0101-symmetric-tree) |
+| [0672-bulb-switcher-ii](https://github.com/PrakashChokhal/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/PrakashChokhal/DSA/tree/master/0101-symmetric-tree) |
+| [0672-bulb-switcher-ii](https://github.com/PrakashChokhal/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -162,6 +165,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0292-nim-game](https://github.com/PrakashChokhal/DSA/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/PrakashChokhal/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PrakashChokhal/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/PrakashChokhal/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [2409-count-days-spent-together](https://github.com/PrakashChokhal/DSA/tree/master/2409-count-days-spent-together) |
