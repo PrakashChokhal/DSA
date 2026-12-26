@@ -9,6 +9,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0035-search-insert-position](https://github.com/PrakashChokhal/DSA/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/PrakashChokhal/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrakashChokhal/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/PrakashChokhal/DSA/tree/master/0064-minimum-path-sum) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/PrakashChokhal/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/PrakashChokhal/DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/PrakashChokhal/DSA/tree/master/0268-missing-number) |
@@ -181,6 +182,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | ------- |
 | [0054-spiral-matrix](https://github.com/PrakashChokhal/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrakashChokhal/DSA/tree/master/0059-spiral-matrix-ii) |
+| [0064-minimum-path-sum](https://github.com/PrakashChokhal/DSA/tree/master/0064-minimum-path-sum) |
 | [0835-image-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0835-image-overlap) |
 ## Geometry
 |  |
@@ -235,6 +237,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0005-longest-palindromic-substring](https://github.com/PrakashChokhal/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/PrakashChokhal/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0064-minimum-path-sum](https://github.com/PrakashChokhal/DSA/tree/master/0064-minimum-path-sum) |
 | [0338-counting-bits](https://github.com/PrakashChokhal/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/PrakashChokhal/DSA/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/PrakashChokhal/DSA/tree/master/0435-non-overlapping-intervals) |
