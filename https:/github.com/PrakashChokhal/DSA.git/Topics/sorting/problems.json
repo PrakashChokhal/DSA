@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T13:53:39.013Z",
+  "updatedAt": "2026-12-26T04:42:23.190Z",
   "problems": [
     {
       "frontendId": "435",
@@ -164,6 +164,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.cpp",
           "sha": "a27599bbe6139c37c4e2956919865513a445c2d3",
           "lastSyncedAt": "2026-12-12T14:37:36.017Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "48b71c9f46c7487842c84192a6219b81faa78f0f",
+          "lastSyncedAt": "2026-12-26T04:42:23.190Z"
         }
       ]
     }
