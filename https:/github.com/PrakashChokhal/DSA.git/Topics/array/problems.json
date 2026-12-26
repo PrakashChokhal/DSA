@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T04:42:23.190Z",
+  "updatedAt": "2026-12-26T14:57:21.311Z",
   "problems": [
     {
       "frontendId": "35",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0054-spiral-matrix/0054-spiral-matrix.cpp",
           "sha": "5effd49502beb712f83b1a133acb54955e6f2cf3",
           "lastSyncedAt": "2026-10-10T15:35:19.027Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "64",
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "problemName": "0064-minimum-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0064-minimum-path-sum/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0064-minimum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0064-minimum-path-sum.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0064-minimum-path-sum/0064-minimum-path-sum.cpp",
+          "sha": "aeab8b5e9b1c772c297f1656c25c78fd9b5589cb",
+          "lastSyncedAt": "2026-12-26T14:57:21.311Z"
         }
       ]
     },
