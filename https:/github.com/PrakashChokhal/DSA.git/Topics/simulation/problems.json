@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T14:31:17.677Z",
+  "updatedAt": "2026-12-26T04:42:23.190Z",
   "problems": [
     {
       "frontendId": "54",
@@ -104,6 +104,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp",
           "sha": "3ab784deccc8df06b76e6e28a439ca4be0a2963e",
           "lastSyncedAt": "2026-12-05T14:14:12.691Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3842-toggle-light-bulbs.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
+          "sha": "48b71c9f46c7487842c84192a6219b81faa78f0f",
+          "lastSyncedAt": "2026-12-26T04:42:23.190Z"
         }
       ]
     }
