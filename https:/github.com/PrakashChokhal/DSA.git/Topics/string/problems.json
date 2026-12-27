@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T13:43:06.228Z",
+  "updatedAt": "2026-12-27T03:48:40.116Z",
   "problems": [
     {
       "frontendId": "5",
@@ -324,6 +324,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
           "sha": "1f7ea6ce22a0547239b7e3d84a5ca490cda19a07",
           "lastSyncedAt": "2026-12-04T14:36:13.006Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "dbbdfd1ca2332b38a27b09506fcd949083ba895d",
+          "lastSyncedAt": "2026-12-27T03:48:40.116Z"
         }
       ]
     }
