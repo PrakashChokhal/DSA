@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-26T04:42:23.190Z",
+  "updatedAt": "2026-12-27T03:48:40.116Z",
   "problems": [
     {
       "frontendId": "54",
@@ -124,6 +124,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3842-toggle-light-bulbs/3842-toggle-light-bulbs.cpp",
           "sha": "48b71c9f46c7487842c84192a6219b81faa78f0f",
           "lastSyncedAt": "2026-12-26T04:42:23.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "dbbdfd1ca2332b38a27b09506fcd949083ba895d",
+          "lastSyncedAt": "2026-12-27T03:48:40.116Z"
         }
       ]
     }
