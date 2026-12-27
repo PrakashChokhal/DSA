@@ -33,6 +33,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [2295-replace-elements-in-an-array](https://github.com/PrakashChokhal/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakashChokhal/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/PrakashChokhal/DSA/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/PrakashChokhal/DSA/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrakashChokhal/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrakashChokhal/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PrakashChokhal/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -173,6 +174,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0836-rectangle-overlap](https://github.com/PrakashChokhal/DSA/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/PrakashChokhal/DSA/tree/master/0976-largest-perimeter-triangle) |
 | [2409-count-days-spent-together](https://github.com/PrakashChokhal/DSA/tree/master/2409-count-days-spent-together) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/PrakashChokhal/DSA/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PrakashChokhal/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/PrakashChokhal/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PrakashChokhal/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -197,6 +199,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | [0059-spiral-matrix-ii](https://github.com/PrakashChokhal/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/PrakashChokhal/DSA/tree/master/0067-add-binary) |
 | [2295-replace-elements-in-an-array](https://github.com/PrakashChokhal/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/PrakashChokhal/DSA/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 | [3498-reverse-degree-of-a-string](https://github.com/PrakashChokhal/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PrakashChokhal/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/PrakashChokhal/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -215,6 +218,7 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PrakashChokhal/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/PrakashChokhal/DSA/tree/master/2256-minimum-average-difference) |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/PrakashChokhal/DSA/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 ## Stack
 |  |
 | ------- |
@@ -362,4 +366,8 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/PrakashChokhal/DSA/tree/master/0005-longest-palindromic-substring) |
+## Combinatorics
+|  |
+| ------- |
+| [3179-find-the-n-th-value-after-k-seconds](https://github.com/PrakashChokhal/DSA/tree/master/3179-find-the-n-th-value-after-k-seconds) |
 <!---LeetCode Topics End-->
