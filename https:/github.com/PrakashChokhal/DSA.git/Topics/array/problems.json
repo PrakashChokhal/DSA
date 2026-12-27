@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T14:57:21.311Z",
+  "updatedAt": "2026-12-27T08:00:27.476Z",
   "problems": [
     {
       "frontendId": "35",
@@ -484,6 +484,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3042-count-prefix-and-suffix-pairs-i/3042-count-prefix-and-suffix-pairs-i.cpp",
           "sha": "735c26d70ac83305802790cd992d549846b1eb3a",
           "lastSyncedAt": "2026-12-21T15:17:09.895Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3179",
+      "title": "Find the N-th Value After K Seconds",
+      "slug": "find-the-n-th-value-after-k-seconds",
+      "problemName": "3179-find-the-n-th-value-after-k-seconds",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3179-find-the-n-th-value-after-k-seconds/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3179-find-the-n-th-value-after-k-seconds/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3179-find-the-n-th-value-after-k-seconds.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3179-find-the-n-th-value-after-k-seconds/3179-find-the-n-th-value-after-k-seconds.cpp",
+          "sha": "a72b980ee1fb0df6a7deba19f9a5fa715898a697",
+          "lastSyncedAt": "2026-12-27T08:00:27.476Z"
         }
       ]
     },
