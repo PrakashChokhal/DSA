@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 46 | 27 | 19 | 0 |
+| 47 | 27 | 20 | 0 |
 
 ## Activity
 
@@ -28,34 +28,35 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-24 | 2 |
 | 2026-12-26 | 2 |
-| 2026-12-27 | 1 |
+| 2026-12-27 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 26 | 57% |
+| Array | 27 | 57% |
 | String | 13 | 28% |
-| Greedy | 11 | 24% |
-| Math | 10 | 22% |
+| Greedy | 11 | 23% |
+| Math | 11 | 23% |
 | Hash Table | 8 | 17% |
-| Simulation | 7 | 15% |
+| Simulation | 8 | 17% |
 | Sorting | 7 | 15% |
 | Bit Manipulation | 5 | 11% |
-| Binary Search | 3 | 7% |
-| Dynamic Programming | 3 | 7% |
+| Binary Search | 3 | 6% |
+| Dynamic Programming | 3 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 33 |
+| [Array](Topics/array/) | 34 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
+| [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
@@ -68,15 +69,15 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [manacher](Topics/manacher/) | 0 |
-| [Math](Topics/math/) | 13 |
+| [Math](Topics/math/) | 14 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Polygons](Topics/polygons/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 7 |
+| [Simulation](Topics/simulation/) | 8 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 1 |
