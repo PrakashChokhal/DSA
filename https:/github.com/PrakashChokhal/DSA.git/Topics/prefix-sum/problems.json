@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-08T14:29:28.436Z",
+  "updatedAt": "2026-12-27T08:00:27.476Z",
   "problems": [
     {
       "frontendId": "1658",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/2256-minimum-average-difference/2256-minimum-average-difference.cpp",
           "sha": "2af527388c1ad95288ff8fee251135dc606ddcac",
           "lastSyncedAt": "2026-12-08T14:29:28.436Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3179",
+      "title": "Find the N-th Value After K Seconds",
+      "slug": "find-the-n-th-value-after-k-seconds",
+      "problemName": "3179-find-the-n-th-value-after-k-seconds",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-n-th-value-after-k-seconds/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3179-find-the-n-th-value-after-k-seconds/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3179-find-the-n-th-value-after-k-seconds/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3179-find-the-n-th-value-after-k-seconds.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3179-find-the-n-th-value-after-k-seconds/3179-find-the-n-th-value-after-k-seconds.cpp",
+          "sha": "a72b980ee1fb0df6a7deba19f9a5fa715898a697",
+          "lastSyncedAt": "2026-12-27T08:00:27.476Z"
         }
       ]
     }
