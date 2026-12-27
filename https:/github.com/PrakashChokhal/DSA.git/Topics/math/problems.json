@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-24T03:12:02.245Z",
+  "updatedAt": "2026-12-27T03:48:40.116Z",
   "problems": [
     {
       "frontendId": "67",
@@ -244,6 +244,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.cpp",
           "sha": "8947c28573606d9d774f884d02b47414541e9c54",
           "lastSyncedAt": "2026-09-02T16:03:00.271Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3894-traffic-signal-color.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3894-traffic-signal-color/3894-traffic-signal-color.cpp",
+          "sha": "dbbdfd1ca2332b38a27b09506fcd949083ba895d",
+          "lastSyncedAt": "2026-12-27T03:48:40.116Z"
         }
       ]
     }
