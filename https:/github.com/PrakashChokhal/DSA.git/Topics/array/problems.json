@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-27T08:00:27.476Z",
+  "updatedAt": "2026-12-28T06:48:55.218Z",
   "problems": [
     {
       "frontendId": "35",
@@ -684,6 +684,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/3942-minimum-operations-to-sort-a-permutation/3942-minimum-operations-to-sort-a-permutation.cpp",
           "sha": "283893aad9f512a5daea236416f37f5c1ff93717",
           "lastSyncedAt": "2026-10-22T15:42:27.936Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3964",
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "problemName": "3964-minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/3964-minimum-lights-to-illuminate-a-road/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/3964-minimum-lights-to-illuminate-a-road/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3964-minimum-lights-to-illuminate-a-road.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.cpp",
+          "sha": "a7eab5456b0b10c11f1d7e2aeff179c39f0f488f",
+          "lastSyncedAt": "2026-12-28T06:48:55.218Z"
         }
       ]
     }
