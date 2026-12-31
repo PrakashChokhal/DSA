@@ -376,4 +376,8 @@ Solutions and implementations of Data Structures, Algorithms, and Leetcode probl
 |  |
 | ------- |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/PrakashChokhal/DSA/tree/master/3179-find-the-n-th-value-after-k-seconds) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/PrakashChokhal/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
