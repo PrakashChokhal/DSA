@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-10-25T16:11:05.709Z",
+  "updatedAt": "2027-01-01T04:08:16.684Z",
   "problems": [
     {
       "frontendId": "35",
@@ -44,6 +44,26 @@
           "path": "https:/github.com/PrakashChokhal/DSA.git/0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.cpp",
           "sha": "e8ee5fe89fb72f49a76319bcde3e7e1b8cbbe93c",
           "lastSyncedAt": "2026-10-25T16:11:05.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "https:/github.com/PrakashChokhal/DSA.git/0278-first-bad-version/",
+      "readmePath": "https:/github.com/PrakashChokhal/DSA.git/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0278-first-bad-version.cpp",
+          "path": "https:/github.com/PrakashChokhal/DSA.git/0278-first-bad-version/0278-first-bad-version.cpp",
+          "sha": "2900dbbd4b5b36b83dcf5e0c66681977778e2708",
+          "lastSyncedAt": "2027-01-01T04:08:16.684Z"
         }
       ]
     },
